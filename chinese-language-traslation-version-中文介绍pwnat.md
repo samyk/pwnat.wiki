@@ -1,6 +1,6 @@
 # pwnat——一种无需第三方服务器就能完成NAT点对点P2P穿透的基于UDP打洞技术的新方法
 >前段原文：https://zhuanlan.zhihu.com/p/40816201
-后端pwnat原文：https://github.com/samyk/pwnat
+<br>后段pwnat原文：https://github.com/samyk/pwnat
 Photo 1，2 by Thomas Kvistholt on Unsplash
 Photo 3 from *Autonomous NAT Traversal * http://samy.pl/pwnat/pwnat.pdf
 
